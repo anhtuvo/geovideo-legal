@@ -3,57 +3,51 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>geovideo terms and privacy</title>
-<meta name="claude:search" content="Terms of Service and Privacy Policy for geovideo, a private tool that makes short geography map videos and uploads them to its owner's own TikTok drafts. A plain black-on-white legal page with two sections, terms and privacy, linked from the top.">
+<title>geovideo</title>
+<meta name="claude:search" content="Home page of geovideo, a private tool that turns geography facts into short animated map videos for TikTok and sends approved videos to its owner's TikTok drafts. A bright orange page with a cartoon globe mascot in a sun hat, a short explanation of how it works in three steps, and links to the terms and privacy policy.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Be+Vietnam+Pro:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#141414);--ink:light-dark(#151515,#ececec);--muted:light-dark(#555,#a8a8a8);--line:light-dark(#ddd,#333)}
+:root{color-scheme:light dark;--bg:light-dark(#ff5a36,#2a120c);--card:light-dark(#fff,#1a1a1a);--ink:light-dark(#10203a,#f1f1f1);--sea:#3aa8ec;--land:#6cc76a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
-html{scroll-padding-top:24px}
-main{max-width:720px;margin:0 auto;padding:48px 20px 80px}
-h1{font-size:40px;line-height:1.05;font-weight:800;margin:0 0 8px}
-h2{font-size:28px;line-height:1.1;font-weight:800;margin:56px 0 4px;padding-top:24px;border-top:2px solid var(--ink)}
-h3{font-size:17px;margin:28px 0 4px}
-p,li{margin:8px 0}
-.meta{color:var(--muted);font-size:14px}
-nav{display:flex;gap:20px;flex-wrap:wrap;margin:20px 0 0;font-weight:700}
-a{color:inherit}
-a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;max-width:1100px;margin:0 auto;padding:56px 20px 48px;color:#fff}
+header img{width:100%;max-width:420px;justify-self:center;border-radius:50%}
+h1{font:800 clamp(44px,8vw,72px)/1 "Baloo 2",sans-serif;margin:0 0 12px}
+header p{font-size:20px;margin:0;max-width:30ch}
+main{background:var(--card);padding:56px 20px 64px}
+.wrap{max-width:1100px;margin:0 auto}
+h2{font:800 34px/1.1 "Baloo 2",sans-serif;margin:0 0 24px}
+ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+li{border-top:6px solid var(--sea);padding-top:14px}
+li:nth-child(2){border-color:var(--land)}li:nth-child(3){border-color:#ff5a36}
+li b{display:block;font:700 22px/1.2 "Baloo 2",sans-serif;margin-bottom:6px}
+.note{margin:36px 0 0;max-width:70ch}
+footer{max-width:1100px;margin:0 auto;padding:24px 20px 40px;color:#fff;display:flex;gap:24px;flex-wrap:wrap;font-weight:600}
+a{color:inherit}a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:720px){header{grid-template-columns:minmax(0,1fr);text-align:center}header p{margin:0 auto}header img{max-width:260px;grid-row:1}ol{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
-<main>
+<header>
+<div>
 <h1>geovideo</h1>
-<p>geovideo is a private tool that makes short geography videos with animated maps and sends finished videos to its owner's own TikTok account as drafts. It is not offered to the public.</p>
-<p class="meta">Last updated 21 December 2026</p>
-<nav><a href="#terms">Terms of Service</a><a href="#privacy">Privacy Policy</a></nav>
-
-<h2 id="terms">Terms of Service</h2>
-<h3>Who may use it</h3>
-<p>geovideo is run by one person for their own TikTok account. No one else can sign up, sign in or use it. By connecting a TikTok account to geovideo, the account owner agrees to these terms.</p>
-<h3>What it does</h3>
-<p>geovideo builds videos from maps, public geographic data, licensed photos and generated narration. When the owner approves a video, geovideo uploads it to the connected TikTok account's drafts. Nothing is posted publicly by geovideo: the account owner reviews, edits and posts each draft in the TikTok app.</p>
-<h3>Content</h3>
-<p>The account owner is responsible for what is posted to their TikTok account and for following TikTok's Terms of Service and Community Guidelines. Photos and data used in videos are credited according to their licences.</p>
-<h3>No warranty</h3>
-<p>geovideo is provided as is, without warranty of any kind. The operator is not liable for any loss arising from its use, to the extent the law allows.</p>
-<h3>Changes</h3>
-<p>These terms may change; the date above shows the latest version. Disconnecting the TikTok account ends use of geovideo.</p>
-
-<h2 id="privacy">Privacy Policy</h2>
-<h3>What geovideo receives from TikTok</h3>
-<p>When the account owner connects TikTok, geovideo receives an access token, a refresh token, the account's open ID and basic profile information (display name and avatar), as allowed by the scopes the owner grants: <code>user.info.basic</code> and <code>video.upload</code>.</p>
-<h3>How it is used</h3>
-<p>The tokens are used only to upload the owner's approved videos to their TikTok drafts and to check whether each upload has arrived. The profile information is used only to show which account is connected. geovideo does not read, collect or store anyone else's data, and does not track viewers.</p>
-<h3>Where it is kept</h3>
-<p>Tokens and video records are stored in a private database on the owner's own computer, which is not reachable from the internet. They are never sold, shared or sent to anyone other than TikTok.</p>
-<h3>Deleting data</h3>
-<p>The owner can disconnect TikTok in geovideo at any time, which deletes the stored tokens, and can also remove access from TikTok's own settings under Security, Manage app permissions.</p>
-<h3>Changes</h3>
-<p>This policy may change; the date above shows the latest version.</p>
+<p>Short videos that explain the world's strangest geography, one map at a time.</p>
+</div>
+<img src="logo.png" alt="A cartoon globe wearing a sun hat" width="320" height="320">
+</header>
+<main>
+<div class="wrap">
+<h2>How it works</h2>
+<ol>
+<li><b>A fact, checked</b>Each video starts from a geography question, with every number backed by at least two sources.</li>
+<li><b>A map that moves</b>The video is built in code from satellite imagery, borders and plate data: the camera flies, countries light up, arrows show what happens.</li>
+<li><b>Reviewed, then posted</b>Approved videos go to the creator's own TikTok drafts, where they are checked, finished and posted by hand.</li>
+</ol>
+<p class="note">geovideo is a private tool used by one creator for their own TikTok account. It does not offer accounts to anyone else and never posts on its own.</p>
+</div>
 </main>
+<footer><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></footer>
 </body>
 </html>
